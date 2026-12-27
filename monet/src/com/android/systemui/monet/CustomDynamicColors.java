@@ -355,9 +355,9 @@ public class CustomDynamicColors {
         return new DynamicColor.Builder()
                 .setName("surface_effect_1")
                 .setPalette((s) -> s.neutralPalette)
-                .setTone((s) -> s.isDark ? 6.0 : 98.0)
+                .setTone((s) -> s.isDark ? 12.0 : 99.0)
                 .setIsBackground(true)
-                .setOpacity((s)-> .54)
+                .setOpacity((s) -> s.isDark ? .44 : .42)
                 .build();
     }
 
